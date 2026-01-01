@@ -1,0 +1,55 @@
+{
+    "supabase": {
+        "url": "https://hnlogmabzhsrxfgdwopi.supabase.co",
+        "key": "sb_publishable_gyskDSuO1Xj7NLbFN944lw_cQDJFwvv"
+    },
+    "openai": {
+        "api_key": "sk_EM3dQx_2w7P64ag8AEQB-6MiBBpZNNdvvTXDmWk5UAg",
+        "model": "gpt-4o-mini",
+        "temperature": 0.3,
+        "max_tokens": 1000
+    },
+    "telegram": {
+        "api_id": 36850600,
+        "api_hash": "3a002429e6b9400463153371103f6b38",
+        "phone": "",
+        "chat_username": "Becauseflatsucks",
+        "session_name": "telegram_classifier_v2"
+    },
+    "sync": {
+        "interval_minutes": 5,
+        "auto_start": true,
+        "batch_size": 20,
+        "max_messages_per_sync": 100
+    },
+    "classification": {
+        "auto_classify": true,
+        "confidence_threshold": 0.7,
+        "types": [
+            "message_type",
+            "sentiment",
+            "priority",
+            "task_detection"
+        ]
+    },
+    "ui": {
+        "theme": "dark",
+        "language": "ru",
+        "minimize_to_tray": true,
+        "show_notifications": true,
+        "start_minimized": false
+    },
+    "system": {
+        "autostart": false,
+        "log_level": "INFO",
+        "log_rotation_days": 7,
+        "single_instance": true
+    },
+    "user_roles": {
+        "default_role": "unknown",
+        "roles": {
+            "работник": [],
+            "руководитель": []
+        }
+    }
+}

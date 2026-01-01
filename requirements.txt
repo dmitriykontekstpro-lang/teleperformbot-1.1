@@ -1,0 +1,13 @@
+PyQt6>=6.6.0
+telethon>=1.34.0
+supabase>=2.3.0
+openai>=1.6.0
+pydantic>=2.5.0
+pystray>=0.19.5
+Pillow>=10.1.0
+python-dotenv>=1.0.0
+winshell>=0.6
+cryptography>=41.0.0
+aiohttp>=3.9.0
+python-dateutil>=2.8.2
+pytz>=2023.3
